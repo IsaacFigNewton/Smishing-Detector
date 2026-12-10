@@ -1,7 +1,8 @@
 # Smishing Detector
+Originally inspired by the paper [Building a framework for detecting smishing messages](https://hdl.handle.net/20.500.11988/1021)
 Currently just an SMS spam-ham classifier.
 
-I tested previous versions on LLM-generated smishing messages (GPT-3 back in 202) with a custom implementation of a KNN classifier, which met with limited success (<=77% accuracy depending on train-test split).
+I tested previous versions on LLM-generated smishing messages (GPT-3 back in 2023) with a custom implementation of a KNN classifier, which met with limited success (<=77% accuracy depending on train-test split).
 This was before I learned about evaluation metrics and cross-validation, though, and I only tried KNN, so I definitely want to try again.
 
 ---
